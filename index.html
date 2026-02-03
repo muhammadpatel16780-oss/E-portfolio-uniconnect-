@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UniConnect</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Find Your Perfect <span>University</span></h1>
+    <p>Apply to over 250+ universities worldwide using one simple platform.</p>
+    <button class="btn" onclick="openForm()">Start Application</button>
+</header>
+
+<section class="features">
+    <div class="card">
+        <h3>250+ Universities</h3>
+        <p>Top universities from every major country.</p>
+    </div>
+    <div class="card">
+        <h3>Student Supported</h3>
+        <p>Supported by students of Jewels International School, Kinshasa.</p>
+    </div>
+    <div class="card">
+        <h3>Expert Guidance</h3>
+        <p>We help you submit the correct information to your dream university.</p>
+    </div>
+</section>
+
+<div id="formPage">
+    <div class="form-box">
+        <button class="closeBtn" onclick="closeForm()">✖</button>
+        <h2>University Application</h2>
+
+        <input placeholder="Full Name">
+        <input type="number" placeholder="Age">
+
+        <select>
+            <option value="">Sex</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <input placeholder="School You Attended">
+        <textarea placeholder="Achievements, Certificates, Degrees..."></textarea>
+        <input placeholder="GPA">
+        <input placeholder="Subject You Want to Study">
+
+        <h3>Select Universities</h3>
+        <div id="universityList"></div>
+
+        <h3>Contact Info</h3>
+        <input placeholder="Phone Number">
+        <input placeholder="Email Address">
+
+        <button class="btn" onclick="submitForm()">Submit Application</button>
+    </div>
+</div>
+
+<footer>
+    Muhammadpatel16780@gmail.com | +243 891 177 927  
+    <br>© 2025 UniConnect
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
